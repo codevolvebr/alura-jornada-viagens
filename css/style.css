@@ -1,0 +1,41 @@
+@font-face {
+  font-family: "Montserrat";
+  src: url(/alura-jornada-viagens/fonts/Montserrat-VariableFont_wght.ttf);
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --primary-color: #8f0101;
+
+  --bg-primary: #e9e9e9;
+  --bg-secundary: #ffffff;
+  --bg-tertiary: #000000;
+
+  --button-bg: #8f0101;
+  --button-hover-bg: #b81515;
+
+  --text-primary-color: #222222;
+  --text-secundary-color: #ffffff;
+
+  --text-title-weigth: 700;
+  --text-weight: 400;
+  --text-menu-weigth: 500;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+body {
+  font-family: "Montserrat";
+}
+
+h1 {
+  font-weight: var(--text-title-weigth);
+  color: var(--primary-color);
+}
